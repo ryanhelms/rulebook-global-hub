@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "name": "rulebook-global-hub",
+  "description": "Canonical global Rulebook hub consolidating shared rules, composable packs, and executable policies across organizations and harnesses.",
+  "initialized": true,
+  "initializedAt": "2026-12-11T22:51:01.270Z",
+  "pluginVersion": "0.7.0",
+  "defaultPacks": [
+    "base"
+  ],
+  "requiredPacks": [],
+  "extends": []
+}

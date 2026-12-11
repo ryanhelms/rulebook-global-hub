@@ -1,0 +1,13 @@
+{
+  "name": "plugin-core",
+  "description": "Multi-harness plugin authoring, manifest parity, OKF 0.2 documentation, and marketplace vendoring.",
+  "extends": [
+    "git-workflow"
+  ],
+  "rules": [
+    "stacks/plugin-authoring.md",
+    "workflows/marketplace-vendoring.md",
+    "workflows/okf-documentation.md"
+  ],
+  "policies": []
+}

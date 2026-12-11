@@ -1,0 +1,12 @@
+{
+  "name": "workstation",
+  "description": "Complete global workstation pack combining engineering-standards, personal harness conventions, and git-guardrails executable policy.",
+  "extends": [
+    "engineering-standards",
+    "personal"
+  ],
+  "rules": [],
+  "policies": [
+    "git-guardrails"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "git-workflow",
+  "description": "Git branching, Conventional Commits, lockstep release versioning, pre-commit docs-sync enforcement, and deterministic git-guardrails policy.",
+  "extends": [
+    "base"
+  ],
+  "rules": [
+    "workflows/git-branching.md",
+    "workflows/release-and-versioning.md",
+    "workflows/pre-commit-docs-sync.md"
+  ],
+  "policies": [
+    "git-guardrails"
+  ]
+}

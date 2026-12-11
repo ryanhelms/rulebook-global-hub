@@ -1,0 +1,10 @@
+{
+  "name": "engineering-standards",
+  "description": "Language-agnostic strict static typing, generics, Gang of Four, Enterprise Integration Patterns, Atomic Design, and git worktree cleanup standards.",
+  "extends": [],
+  "rules": [
+    "global/strict-typing-and-design-patterns.md",
+    "global/git-worktrees.md"
+  ],
+  "policies": []
+}

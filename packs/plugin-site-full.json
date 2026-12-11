@@ -1,0 +1,10 @@
+{
+  "name": "plugin-site-full",
+  "description": "Complete pack for plugin repositories shipping both a marketplace plugin and a synchronized Cloudflare static documentation website.",
+  "extends": [
+    "plugin-core",
+    "plugin-site"
+  ],
+  "rules": [],
+  "policies": []
+}

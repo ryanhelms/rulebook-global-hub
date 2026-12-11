@@ -1,0 +1,14 @@
+{
+  "name": "base",
+  "description": "Baseline shared engineering, security, OKF 0.2 documentation, and code-to-docs parity invariants for any repository.",
+  "extends": [
+    "engineering-standards"
+  ],
+  "rules": [
+    "global/core.md",
+    "global/security-no-secrets.md",
+    "global/documentation-standard.md",
+    "global/docs-code-parity.md"
+  ],
+  "policies": []
+}

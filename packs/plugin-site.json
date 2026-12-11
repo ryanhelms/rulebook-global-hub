@@ -1,0 +1,15 @@
+{
+  "name": "plugin-site",
+  "description": "React + Vite + TypeScript plugin websites, Helms UI/docs stack, OKF 0.2 docs, Cloudflare static deploy, pre-commit checks, and rulebook CI sync.",
+  "extends": [
+    "git-workflow"
+  ],
+  "rules": [
+    "stacks/helms-console-ui.md",
+    "stacks/react-vite-plugin-site.md",
+    "workflows/cloudflare-static-deploy.md",
+    "workflows/okf-documentation.md",
+    "workflows/rulebook-sync-ci.md"
+  ],
+  "policies": []
+}

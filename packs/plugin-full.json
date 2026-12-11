@@ -1,0 +1,9 @@
+{
+  "name": "plugin-full",
+  "description": "Alias for plugin-site-full pack.",
+  "extends": [
+    "plugin-site-full"
+  ],
+  "rules": [],
+  "policies": []
+}

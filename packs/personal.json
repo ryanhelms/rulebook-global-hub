@@ -1,0 +1,11 @@
+{
+  "name": "personal",
+  "description": "Personal cross-harness authoring, plain-language writing (ISO 24495-1), CodeGraph, and local-dev helper conventions.",
+  "extends": [],
+  "rules": [
+    "personal/claude-instructions.md",
+    "personal/codex-instructions.md",
+    "personal/local-dev-helpers.md"
+  ],
+  "policies": []
+}
