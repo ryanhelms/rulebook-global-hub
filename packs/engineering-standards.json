@@ -1,11 +1,12 @@
 {
   "name": "engineering-standards",
-  "description": "Language-agnostic strict static typing, generics, Gang of Four, Enterprise Integration Patterns, Atomic Design, test coverage, and git worktree cleanup standards.",
+  "description": "Language-agnostic strict static typing, generics, Gang of Four, Enterprise Integration Patterns, Atomic Design, Helms Design tokens and themes, test coverage, and git worktree cleanup standards.",
   "extends": [],
   "rules": [
     "global/strict-typing-and-design-patterns.md",
     "global/test-coverage.md",
-    "global/git-worktrees.md"
+    "global/git-worktrees.md",
+    "global/helms-design.md"
   ],
   "policies": []
 }

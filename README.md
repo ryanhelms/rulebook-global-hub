@@ -10,7 +10,7 @@ Organization hubs (such as `ryanhelms/rulebook-hub` and `ByteDeskAI/rulebook-hub
 
 | Pack | Extends | Rules & Policies |
 | :--- | :--- | :--- |
-| `engineering-standards` | — | `global/strict-typing-and-design-patterns.md` (locked), `global/test-coverage.md` (locked, >95% each for lines, statements, functions and branches), `global/git-worktrees.md` (locked) |
+| `engineering-standards` | — | `global/strict-typing-and-design-patterns.md` (locked), `global/test-coverage.md` (locked, >95% each for lines, statements, functions and branches), `global/git-worktrees.md` (locked), `global/helms-design.md` (loaded on demand for interface work) |
 | `personal` | — | `personal/claude-instructions.md`, `personal/codex-instructions.md`, `personal/local-dev-helpers.md` |
 | `workstation` | `engineering-standards`, `personal` | Policy: `git-guardrails` |
 | `base` | `engineering-standards` | `global/core.md`, `global/security-no-secrets.md`, `global/documentation-standard.md`, `global/docs-code-parity.md` |
