@@ -3,9 +3,10 @@
   "description": "Language-agnostic strict static typing, generics, Gang of Four, Enterprise Integration Patterns, Atomic Design, test coverage, and git worktree cleanup standards.",
   "extends": [],
   "rules": [
+    "global/anti-ai-slop-ui.md",
+    "global/git-worktrees.md",
     "global/strict-typing-and-design-patterns.md",
-    "global/test-coverage.md",
-    "global/git-worktrees.md"
+    "global/test-coverage.md"
   ],
   "policies": []
 }

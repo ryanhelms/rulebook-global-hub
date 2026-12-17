@@ -4,21 +4,22 @@ Canonical global Rulebook hub consolidating shared rules, composable packs, and 
 
 ## Packs
 
-- **`base`** — Baseline shared engineering, security, OKF 0.2 documentation, and code-to-docs parity invariants for any repository. (extends: engineering-standards) (7 local rules)
-- **`engineering-standards`** — Language-agnostic strict static typing, generics, Gang of Four, Enterprise Integration Patterns, Atomic Design, test coverage, and git worktree cleanup standards. (3 local rules)
-- **`git-workflow`** — Git branching, Conventional Commits, lockstep release versioning, pre-commit docs-sync enforcement, and deterministic git-guardrails policy. (extends: base) (10 local rules, 1 policies)
+- **`base`** — Baseline shared engineering, security, OKF 0.2 documentation, and code-to-docs parity invariants for any repository. (extends: engineering-standards) (8 local rules)
+- **`engineering-standards`** — Language-agnostic strict static typing, generics, Gang of Four, Enterprise Integration Patterns, Atomic Design, test coverage, and git worktree cleanup standards. (4 local rules)
+- **`git-workflow`** — Git branching, Conventional Commits, lockstep release versioning, pre-commit docs-sync enforcement, and deterministic git-guardrails policy. (extends: base) (11 local rules, 1 policies)
 - **`personal`** — Personal cross-harness authoring, plain-language writing (ISO 24495-1), CodeGraph, and local-dev helper conventions. (3 local rules)
-- **`plugin-core`** — Multi-harness plugin authoring, manifest parity, OKF 0.2 documentation, and marketplace vendoring. (extends: git-workflow) (13 local rules, 1 policies)
-- **`plugin-full`** — Alias for plugin-site-full pack. (extends: plugin-site-full) (17 local rules, 1 policies)
-- **`plugin-site-full`** — Complete pack for plugin repositories shipping both a marketplace plugin and a synchronized Cloudflare static documentation website. (extends: plugin-core, plugin-site) (17 local rules, 1 policies)
-- **`plugin-site`** — React + Vite + TypeScript plugin websites, Helms UI/docs stack, OKF 0.2 docs, Cloudflare static deploy, pre-commit checks, and rulebook CI sync. (extends: git-workflow) (15 local rules, 1 policies)
-- **`plugin-website`** — Alias for plugin-site pack. (extends: plugin-site) (15 local rules, 1 policies)
-- **`workstation`** — Complete global workstation pack combining engineering-standards, personal harness conventions, and git-guardrails executable policy. (extends: engineering-standards, personal) (6 local rules, 1 policies)
+- **`plugin-core`** — Multi-harness plugin authoring, manifest parity, OKF 0.2 documentation, and marketplace vendoring. (extends: git-workflow) (14 local rules, 1 policies)
+- **`plugin-full`** — Alias for plugin-site-full pack. (extends: plugin-site-full) (18 local rules, 1 policies)
+- **`plugin-site-full`** — Complete pack for plugin repositories shipping both a marketplace plugin and a synchronized Cloudflare static documentation website. (extends: plugin-core, plugin-site) (18 local rules, 1 policies)
+- **`plugin-site`** — React + Vite + TypeScript plugin websites, Helms UI/docs stack, OKF 0.2 docs, Cloudflare static deploy, pre-commit checks, and rulebook CI sync. (extends: git-workflow) (16 local rules, 1 policies)
+- **`plugin-website`** — Alias for plugin-site pack. (extends: plugin-site) (16 local rules, 1 policies)
+- **`workstation`** — Complete global workstation pack combining engineering-standards, personal harness conventions, and git-guardrails executable policy. (extends: engineering-standards, personal) (7 local rules, 1 policies)
 
 ## Rules Catalog
 
 | Rule | Mode | Paths | Policy | Description |
 | :--- | :--- | :--- | :--- | :--- |
+| `rules/global/anti-ai-slop-ui.md` | `always` | — | locked | Prevent AI-generated UI slop: strict limits on badges, chrome stacking, identifier casing, clipping, floating overlays, forms, and micro-widgets across all UIs |
 | `rules/global/core.md` | `always` | — | — | Core engineering invariants across plugin and website repositories |
 | `rules/global/docs-code-parity.md` | `always` | — | — | Keep OKF 0.2 documentation, code examples, and site/plugin.site.json synchronized with real architecture and code |
 | `rules/global/documentation-standard.md` | `always` | — | — | Canonical OKF 0.2 documentation standard, protected plugin runtime boundary, and loose-doc prohibition |
