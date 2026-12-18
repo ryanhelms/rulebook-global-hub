@@ -21,3 +21,8 @@ locked: true
 - **Zero-touch promotion:** On every merge to the default branch, CI automatically promotes `.coverage-thresholds.json` to the new higher baseline. Thresholds move monotonically upward and never auto-decrease.
 - Never lower baselines, exclude production files, skip tests, weaken assertions, or add ignore pragmas to pass. Instrument or explicitly report any unavailable metric—never count an unmeasured metric as passing.
 - Run the full regression suite with coverage before declaring work complete and report all four metrics against the repo's current baseline.
+
+## Pre-Commit Coverage Enforcement (Every Repo)
+- Every repository using `.coverage-thresholds.json` MUST enforce its current ratchet baseline in a tracked `.githooks/pre-commit` hook (`git config core.hooksPath .githooks`) so coverage regressions, missing diff coverage, and stale generated API/snapshot metadata are caught **before commit** rather than clogging CI.
+- On commit, run the coverage test suite(s) touched by the staged files against the committed `.coverage-thresholds.json` ratchet baseline (using `HEAD` as the default diff base unless overridden by the repo's coverage-base env var).
+- If a repository with `.coverage-thresholds.json` lacks a coverage-enforcing pre-commit hook, add and enable `.githooks/pre-commit`. Never bypass it with `--no-verify` or push commits/tags before the local ratchet passes.
